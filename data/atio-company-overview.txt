@@ -1,0 +1,18 @@
+TITLE: atio – Unternehmensprofil (Kurz)
+CATEGORY: Company
+KEYWORDS: atio, Industrial IoT, Software, Digitalisierung, Industrie 5.0, Vernetzung, Maschinen, Prozesse
+STAND: 2026-01-13
+SOURCE: Nutzer-Input (JSON-Export) + ATIO-Leistungsübersicht-Kurz-2026.pdf
+
+KURZBESCHREIBUNG
+atio ist ein Unternehmen, das sich auf Industrial-IoT-Projekte und Software spezialisiert hat. Ziel ist es, Unternehmen bei der Digitalisierung von Fabriken, Maschinen und Prozessen zu unterstützen – inklusive Vernetzung, Datentransparenz und nutzerorientierter Anwendungen.
+
+MISSION / POSITIONIERUNG
+Bei atio unterstützen wir Unternehmen dabei, ihre Digitalisierungsziele zu erreichen, indem wir Lösungen liefern, die auf individuelle Anforderungen zugeschnitten sind. Schwerpunkte sind Industrial IoT, digitale Vernetzung von Maschinen/Anlagen und moderne Industrie-Ansätze (z. B. Industrie 5.0).
+
+WAS ATIO TYPISCHERWEISE LIEFERT (BEISPIELE)
+- Transparenz über Betriebs-, Anlagen- und Produktionskennzahlen
+- Echtzeit-Überwachung von Maschinen und Produktionsprozessen
+- Analyse und Visualisierung von Produktionsdaten
+- Integration von Maschinen, Anlagen und IT-Systemen (z. B. ERP/MES/PPS)
+- AR/MR-gestützte Unterstützung für Mitarbeitende und Service-Prozesse

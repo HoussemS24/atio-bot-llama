@@ -1,0 +1,13 @@
+TITLE: Kompetenz – Schulung
+CATEGORY: Competency
+KEYWORDS: Schulung, Trainingskonzept, Standardschulung, Kundenschulung, Partnerstandort, Onsite, Workshop
+STAND: 2026-01-13
+SOURCE: Nutzer-Input (JSON-Export)
+
+KURZBESCHREIBUNG
+Während Projekten entwickelt atio ein kundenspezifisches Schulungskonzept. Neben Standardschulungen sind Trainings beim Kunden vor Ort oder an eigenen bzw. Partnerstandorten möglich.
+
+KERNPUNKTE
+- Individuelle Schulungskonzepte
+- Standardschulungen + kundenbezogene Inhalte
+- Durchführung beim Kunden oder an (Partner-)Standorten

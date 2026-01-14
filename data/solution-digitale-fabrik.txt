@@ -1,0 +1,27 @@
+TITLE: Lösung – Lösungen für die digitale Fabrik
+CATEGORY: Solution
+KEYWORDS: Digitale Fabrik, Vernetzung, Produktionsdaten, Betriebskennzahlen, Echtzeit-Analyse, Augmented Reality, Mitarbeiterproduktivität
+STAND: 2026-01-13
+SOURCE: Nutzer-Input (JSON-Export)
+
+KURZBESCHREIBUNG
+Mit Softwareprodukten führender IoT-Anbieter können unterschiedliche Anwendungsszenarien für die Digitale Fabrik umgesetzt werden – von der Erfassung/Digitalisierung bestehender Fabriken bis zur Vernetzung von Produktions-Equipment.
+
+FOKUS
+- Abbildung der Digitalen Fabrik über Datenintegration, Visualisierung und Assistenzsysteme
+- Vernetzung von Maschinen/Anlagen und Bereitstellung entscheidungsrelevanter Informationen
+
+MODULE / BEISPIEL-FEATURES
+1) Betriebskennzahlen
+   - Transparenz über Betriebs-, Anlagen- und Produktionskennzahlen
+
+2) Echtzeit Analyse
+   - Informationen zur richtigen Zeit am richtigen Ort innerhalb der Fertigung
+
+3) Mitarbeiterproduktivität
+   - Unterstützung der Mitarbeitenden bei Produktionsprozessen durch moderne Augmented-Reality-Technologien
+
+TYPISCHE FRAGEN (FAQ-SNIPPETS)
+- Welche Kennzahlen kann man typischerweise abbilden?
+- Wie werden Maschinen/IT-Systeme angebunden?
+- Welche Dashboards/Visualisierungen sind möglich?

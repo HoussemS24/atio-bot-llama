@@ -1,0 +1,25 @@
+TITLE: Lösung – Digitale Fabrikplanung
+CATEGORY: Solution
+KEYWORDS: Digitale Fabrikplanung, Laserscanning, Iststanderfassung, 3D-Modellierung, Simulation, AR, MR, Fabriklayout
+STAND: 2026-01-13
+SOURCE: Nutzer-Input (JSON-Export)
+
+KURZBESCHREIBUNG
+Die Digitale Fabrikplanung ermöglicht die Optimierung bestehender Fertigungshallen sowie den Austausch/Neuaufbau von Anlagen und Maschinen auf Basis digitaler Modelle. Änderungen können vorab geplant, visualisiert und simuliert werden.
+
+KERNFUNKTIONEN (KEY FEATURES)
+- Vollständige Erfassung und Digitalisierung von Werken, Fertigungshallen und Anlagen
+- Laserscanning für präzise Iststanderfassung
+- 3D-Modellierung als Basis für Planungsänderungen
+- AR/MR-Szenarien für Fabrikplanung und Visualisierung
+- Digitale Modelle zur Simulation und Optimierung
+
+NUTZEN (BENEFITS)
+- Schnellere und effektivere Reaktion auf Änderungsanforderungen
+- Bessere Planung von Fertigungsänderungen in der realen Welt
+- Verbesserte Visualisierung und Kommunikation zwischen Stakeholdern
+
+TYPISCHE FRAGEN (FAQ-SNIPPETS)
+- Wie läuft eine Ist-Aufnahme (Laserscanning) ab?
+- Welche Formate/Modelle werden geliefert (z. B. 3D-Modelle, Layouts)?
+- Wie werden Änderungen simuliert und bewertet?

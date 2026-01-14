@@ -1,0 +1,15 @@
+TITLE: atio – Kontakt & Social
+CATEGORY: Company
+KEYWORDS: Kontakt, Adresse, Telefon, E-Mail, Social, LinkedIn
+STAND: 2026-01-13
+SOURCE: Nutzer-Input (JSON-Export) + ATIO-Leistungsübersicht-Kurz-2026.pdf
+
+KONTAKT
+Adresse: Karlstraße 37, 89073 Ulm
+Telefon: +49 731 96 33 99-0
+E-Mail: info@atio.de
+Website: www.atio.de
+
+SOCIAL
+LinkedIn: https://linkedin.com/company/atio
+Twitter/X: https://twitter.com/atio

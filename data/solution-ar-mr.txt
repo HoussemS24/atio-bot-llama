@@ -1,0 +1,1 @@
+Lösung: Augmented & Mixed Reality (AR/MR). Nutzen: Visuelle Darstellung digitaler Infos, Remote Support, digitale Arbeitsanweisungen, Reduktion von Schulungsaufwand. Endgeräte: Tablets, Smart Glasses (Hololens, RealWear). Use-Cases: Wartung, Montage, Schulung, Qualitätssicherung.

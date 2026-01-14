@@ -1,0 +1,13 @@
+TITLE: Kompetenz – Beratung & Implementierung
+CATEGORY: Competency
+KEYWORDS: Beratung, Implementierung, User Stories, Quick Wins, Akzeptanz, Nutzen, digitale Prozesskette, Projektidee, Support
+STAND: 2026-01-13
+SOURCE: Nutzer-Input (JSON-Export)
+
+KURZBESCHREIBUNG
+atio fokussiert kurzfristigen Projekterfolg und schnelle Nutzbarkeit. Gemeinsam werden User Stories identifiziert, die schnelle Erfolge ermöglichen und Akzeptanz fördern. Unterstützung erfolgt entlang der digitalen Prozesskette – von der Idee bis zum Support.
+
+KERNPUNKTE
+- User-Story-orientiertes Vorgehen (Quick Wins)
+- Fokus auf messbaren Nutzen und Akzeptanz
+- End-to-End Begleitung von Projektidee bis Support

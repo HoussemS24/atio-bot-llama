@@ -1,0 +1,13 @@
+TITLE: Partnerschaft – PTC (Silber Partner) & autorisierter Händler
+CATEGORY: Partnership
+KEYWORDS: PTC, Silber Partner, autorisierter Händler, IoT-Software, ThingWorx, Kompetenz, Zertifizierung
+STAND: 2026-01-13
+SOURCE: Nutzer-Input (JSON-Export)
+
+KURZBESCHREIBUNG
+atio ist PTC Silber Partner und autorisierter Händler für IoT-Softwarelösungen von PTC. Kunden profitieren von zertifiziertem Fachwissen und umfassender Expertise.
+
+SUPPORT-BEREICHE (AUSZUG)
+- Augmented & Mixed Reality Lösungen
+- IoT-Lösungskonzeption und Implementierung (Engineering & Produktentwicklung)
+- IoT-Lösungskonzeption in den Bereichen Gebäudetechnik und Bau

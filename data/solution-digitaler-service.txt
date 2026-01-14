@@ -1,0 +1,21 @@
+TITLE: Lösung – Lösungen für den digitalen Service
+CATEGORY: Solution
+KEYWORDS: Digitaler Service, Maschinen im Feld, Echtzeitüberwachung, proaktiv, Remote Guidance, AR, MR, Inbetriebnahme, Schulung
+STAND: 2026-01-13
+SOURCE: Nutzer-Input (JSON-Export)
+
+KURZBESCHREIBUNG
+Durch die Vernetzung von Maschinen/Anlagen im Feld erhalten Unternehmen Echtzeiteinblicke in den Zustand ihrer Produkte. Analysen helfen dabei, Probleme frühzeitig zu erkennen und Service-Einsätze effizienter zu gestalten.
+
+KERNFÄHIGKEITEN (CAPABILITIES)
+- Echtzeitüberwachung von Maschinen und Anlagen
+- Proaktive Problemerkennung
+- Remote Guidance Lösungen für Techniker
+- Globale Zusammenarbeit von Experten
+- Unterstützung bei Inbetriebnahme und Schulung
+- AR/MR-gestützte Fernunterstützung
+
+TYPISCHE FRAGEN (FAQ-SNIPPETS)
+- Welche Daten/Signale braucht man für die Zustandsüberwachung?
+- Wie funktioniert Remote Guidance (Endgeräte, Ablauf)?
+- Welche Vorteile hat proaktiver Service gegenüber reaktivem Service?
